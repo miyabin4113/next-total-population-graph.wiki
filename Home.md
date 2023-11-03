@@ -12,7 +12,7 @@
 
 ## 構成
 
-![人口構成グラフ環境構成表](https://github.com/miyabin66/next-total-population-graph/assets/20416719/5b4733d6-c22e-44bc-a8b6-9a5f22301105)
+![人口構成グラフ環境構成表](https://github.com/miyabin66/next-total-population-graph/assets/20416719/af082748-4ba0-4f18-bb9a-7ad4403a3233)
 
 ## API構成
 
