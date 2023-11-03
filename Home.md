@@ -12,6 +12,10 @@
 
 ## 構成
 
+![人口構成グラフ環境構成表](https://github.com/miyabin66/next-total-population-graph/assets/20416719/5b4733d6-c22e-44bc-a8b6-9a5f22301105)
+
+## API構成
+
 APIはRESASのAPIを使用している。  
 ただし、X-API-KEYを隠蔽した状態でgetする必要があるのでNext.jsのAPI Routesをプロキシサーバーのような形で間に挟んでいる。　　
 
