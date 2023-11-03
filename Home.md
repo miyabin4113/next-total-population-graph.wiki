@@ -19,7 +19,11 @@
 APIはRESASのAPIを使用している。  
 ただし、X-API-KEYを隠蔽した状態でgetする必要があるのでNext.jsのAPI Routesをプロキシサーバーのような形で間に挟んでいる。　　
 
+### 都道府県一覧
+![都道府県一覧](https://github.com/miyabin66/next-total-population-graph/assets/20416719/ff493a0e-8eab-474d-b7d4-41ebd01384ce)
 
+### 人口構成
+![人口構成](https://github.com/miyabin66/next-total-population-graph/assets/20416719/9eaf6be5-526d-4e4f-96d7-edf21f3b4380)
 
 ## API routesで実装したAPI
 
